@@ -61,7 +61,6 @@ function Footer({ kind }: { kind: PageKind }) {
         </div>
         <div className="row2">
           <span>© Nicholas Chong Shi Loong</span>
-          <span>Prototype — Direction A “Live Trace”</span>
         </div>
       </div>
     </footer>
